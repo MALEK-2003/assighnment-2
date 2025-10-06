@@ -1,0 +1,781 @@
+html{
+    height: 100%;
+    width: 100%;
+}
+body {
+    font-family: Arial, sans-serif; /* اختر خطًا مناسبًا، Arial أو Helvetica جيد */
+    background-color: #c300ff; /* خلفية بيضاء */
+    color: #000000; /* لون النص الرئيسي أسود */
+    /*margin: 0;
+    padding: 20px; 
+    padding-inline: 50%;
+    display: flex; 
+    justify-content: center;
+    min-height: 100vh;
+    align-items: flex-start;*/ }
+/* الفقرة الوصفية */
+.description-text {
+    font-weight: 900;
+    font-size:50%;
+    color:rgb(255, 255, 255); /* لون رمادي داكن قليلاً */
+    margin-bottom: 10px; /* مسافة أسفل الفقرة */
+}
+.heading{
+    font-size: 25px;
+    color: #333333; /* لون رمادي داكن قليلاً */
+    line-height: 1.5; /* تباعد أسطر طبيعي */
+    margin-bottom: 10px; /* مسافة أسفل الفقرة */
+}
+/* حاوية الأزرار */
+.buttons-container {
+    display: flex;
+    gap: 15px; /* مسافة بين الأزرار */
+    width: 50%;
+    /* المحاذاة الافتراضية تكون لليسار وهي المناسبة هنا */
+}
+
+/* تنسيق الأزرار العامة */
+.cta-button {
+    padding: 12px 30px;
+    border: none;
+    cursor: pointer;
+    font-size: 25px;
+    font-weight: 600;
+    border-radius: 20px; /* حواف مستديرة قليلاً */
+    transition: background-color 0.3s, color 0.3s, border 0.3s;
+}
+
+/* الزر الأساسي (Start Your Journey) - الخلفية الداكنة */
+.cta-button.primary {
+    background-color: #212121; /* لون أسود/رمادي داكن للخلفية */
+    color: #ffffff; /* لون النص أبيض */
+    border: 2px solid #212121;
+}
+
+.cta-button.primary:hover {
+    background-color: #000000;
+}
+
+/* الزر الثانوي (Learn More) - الخلفية الفاتحة */
+.cta-button.secondary {
+    background-color: transparent; /* خلفية شفافة */
+    color: #333333; /* لون النص رمادي */
+    border: 1px solid #cccccc; /* إطار رمادي فاتح */
+}
+
+.cta-button.secondary:hover {
+    border-color: #333333;
+    color: #000000;
+}
+.container{
+    width: 80%;
+    
+    margin: auto;
+    padding-block: 50px;
+    
+}
+.allcards{
+    
+    background-color: white;
+    border-radius:100px ;
+}
+.allcards .container{
+    height: 100%;
+}
+.navbar{
+    float: right;
+    width: 30%;
+    padding-block: 50px;
+
+}
+div .clear{
+    clear: both;
+}
+img{
+    width: 130%;
+    border-radius: 10%;
+    
+}
+
+.why-choose-section {
+    text-align: center;
+    padding-block: 10%;
+    margin-top: 10%;
+    background-color: lightblue;
+    border-radius: 30%;
+}
+
+/* تنسيق رأس القسم (العنوان والوصف) */
+.section-header {
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.section-header p {
+    font-size: 18px;
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* --- تنسيق حاوية البطاقات وتوزيعها باستخدام Flexbox --- */
+.cards-container {
+    display: flex; /* تفعيل Flexbox */
+    justify-content: space-between; /* توزيع المسافة بين البطاقات */
+    gap: 25px; /* مسافة بين البطاقات */
+    padding: 0 50px; /* إعطاء مسافة من حافة الشاشة */
+
+}
+
+/* تنسيق البطاقة الواحدة */
+.feature-card {
+    flex: 1; /* جعل البطاقات تأخذ نفس المساحة */
+    text-align: center; /* محاذاة محتوى البطاقة لليسار */
+    background-color: #00fed4; /* خلفية بيضاء للبطاقة */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); /* ظل خفيف للبطاقة لتبدو بارزة */
+    min-height: 250px; /* تحديد ارتفاع أدنى لتبدو البطاقات متساوية */
+}
+
+.feature-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    
+}
+
+.feature-card p {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+    
+}
+
+.outer-square1 {
+    /* 1. الحجم واللون: يمثل المربع الأزرق الخارجي */
+    width: 100px;       /* عرض المربع */
+    height: 100px;      /* طول المربع */
+    background-color: #004d99; /* لون الخلفية: أزرق داكن */
+  margin-left: 35%;
+    /* 2. التدوير (الزوايا الدائرية): الأهم لعمل الشكل */
+    border-radius: 30px; /* كلما زادت القيمة، زاد تدوير الحواف */
+  
+    /* 3. التوسيط: لضمان وجود مسافة متساوية بين المربع الداخلي والخارجي */
+    display: flex;
+    justify-content: center; /* توسيط أفقي */
+    align-items: center;     /* توسيط رأسي */
+  }
+  
+  .inner-square1 {
+    /* 1. الحجم واللون: يمثل المربع الفاتح الداخلي */
+    width: 40px;        /* يجب أن يكون أصغر من المربع الخارجي */
+    height: 40px;
+    background-color: #f0f0f0; /* لون الخلفية: فاتح/أبيض مائل للرمادي */
+  
+    /* 2. التدوير: لتدوير حواف المربع الداخلي */
+    border-radius: 15px; /* قيمة أقل من الـ 30px للمربع الخارجي */
+  }
+.outer-square2 {
+    /* 1. الحجم واللون: يمثل المربع الأزرق الخارجي */
+    width:90px;       /* عرض المربع */
+    height:90px;      /* طول المربع */
+    background-color: #fa05d6; /* لون الخلفية: أزرق داكن */
+  margin-left: 35%;
+    /* 2. التدوير (الزوايا الدائرية): الأهم لعمل الشكل */
+    border-radius: 30px; /* كلما زادت القيمة، زاد تدوير الحواف */
+  
+    /* 3. التوسيط: لضمان وجود مسافة متساوية بين المربع الداخلي والخارجي */
+    display: flex;
+    justify-content: center; /* توسيط أفقي */
+    align-items: center;     /* توسيط رأسي */
+  }
+  
+  .inner-square2 {
+    /* 1. الحجم واللون: يمثل المربع الفاتح الداخلي */
+    width: 30px;        /* يجب أن يكون أصغر من المربع الخارجي */
+    height: 30px;
+    background-color: #f0f0f0; /* لون الخلفية: فاتح/أبيض مائل للرمادي */
+  
+    /* 2. التدوير: لتدوير حواف المربع الداخلي */
+    border-radius: 15px; /* قيمة أقل من الـ 30px للمربع الخارجي */
+  }
+.outer-square3 {
+    /* 1. الحجم واللون: يمثل المربع الأزرق الخارجي */
+    width: 80px;       /* عرض المربع */
+    height: 80px;      /* طول المربع */
+    background-color: #fe8c01; /* لون الخلفية: أزرق داكن */
+  margin-left: 35%;
+    /* 2. التدوير (الزوايا الدائرية): الأهم لعمل الشكل */
+    border-radius: 30px; /* كلما زادت القيمة، زاد تدوير الحواف */
+  
+    /* 3. التوسيط: لضمان وجود مسافة متساوية بين المربع الداخلي والخارجي */
+    display: flex;
+    justify-content: center; /* توسيط أفقي */
+    align-items: center;     /* توسيط رأسي */
+  }
+  
+  .inner-square3 {
+    /* 1. الحجم واللون: يمثل المربع الفاتح الداخلي */
+    width: 40px;        /* يجب أن يكون أصغر من المربع الخارجي */
+    height: 40px;
+    background-color: #f0f0f0; /* لون الخلفية: فاتح/أبيض مائل للرمادي */
+  
+    /* 2. التدوير: لتدوير حواف المربع الداخلي */
+    border-radius: 15px; /* قيمة أقل من الـ 30px للمربع الخارجي */
+  }
+
+  /* -------------------------------------- */
+/* 1. تنسيق العنصر الرئيسي (لعرض الصورة والمحتوى جنباً إلى جنب) */
+/* -------------------------------------- */
+.parent {
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    flex:0 0 48%;
+    min-width:280px;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow: 0 6px 18px rgba(20,20,30,0.06);
+    /* **Flexbox لترتيب العناصر أفقياً** */
+    
+    /* لتحديد المسافة البادئة والهامش الكلي للحاوية */
+    margin: 50px auto;
+    max-width: 1200px;
+    padding: 20px;
+    /* لمحاذاة العناصر إلى الأعلى (الصورة والمحتوى) */
+    align-items: flex-start;
+    background-color: white;
+}
+
+/* ------w-------------------------------- */
+/* 2. تنسيق قسم الصورة (.image) */
+/* -------------------------------------- */
+.image {
+    /* الصورة تأخذ جزءًا من العرض الكلي */
+    flex: 0 0 10%; /* تأخذ 55% من المساحة ولا تنكمش */
+    /* إضافة حدود مدورة للصورة (للتطابق مع الصورة المرجعية) */
+    border-radius: 10px;
+    /* لمنع امتداد الصورة خارج الحدود */
+    overflow:hidden; 
+    flex:0 0 48%;
+    min-width:280px;
+    border-radius:14px;
+    
+}
+
+.image img {
+    /* لجعل الصورة تملأ مساحة الـ div الخاص بها */
+    width: 100%;
+
+}
+
+/* -------------------------------------- */
+/* 3. تنسيق قسم المحتوى (.child) */
+/* -------------------------------------- */
+.child {
+    /* المحتوى يأخذ المساحة المتبقية */
+     /* مسافة بين الصورة والمحتوى */
+     flex:0 0 48%;
+     width:100%;
+     height:100%;
+     object-fit:cover;
+
+}
+
+.child h1 {
+    /* العنوان الرئيسي (More Than Just a Gym) */
+/* حجم كبير */
+    background-color: #00fed4;
+    font-weight: bold;
+    margin-left: 50%;
+    color: black;
+    float:left;
+    text-align: left;
+}
+
+/* -------------------------------------- */
+/* 4. تنسيق أقسام المحتوى الفرعية (Group Classes, Nutrition, Recovery) */
+/* -------------------------------------- */
+.more1, .more2, .more3 {
+    /* **الخط العمودي** على اليسار (محل الـ |) */
+    border-left: 3px solid black; 
+    /* المسافة بين الخط والنص */
+    margin-left: 50%;
+    margin-bottom: 1%;
+    /* مسافة أسفل كل قسم لفصلها عن التالي */
+    /* للتأكد من أن النص يبدأ من اليسار */
+    text-align: left;
+    float: left;
+}
+
+.more1 h2, .more2 h2, .more3 h2 {
+    /* عناوين الأقسام الفرعية  */
+    color:red;
+
+    font-weight: 600; /* خط شبه عريض */
+    margin-top: 10px;
+    margin-bottom: 5px;
+    
+}
+
+.more1 p, .more2 p, .more3 p {
+    /* النص الوصفي */
+    background-color: yellow;
+    font-size: 1em;
+    line-height: 1.4;
+    margin: 100;
+    color: #555;
+}
+
+
+
+.member{
+    width: 80%;
+    margin: auto;
+    padding-block: 50px;
+    flex: 1; /* جعل البطاقات تأخذ نفس المساحة */
+    text-align: center; /* محاذاة محتوى البطاقة لليسار */
+    background-color: #08f8bc; /* خلفية بيضاء للبطاقة */
+    padding: 30px;
+    border-radius: 50px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.08); /* ظل خفيف للبطاقة لتبدو بارزة */
+}
+.what{
+    align-items: center;
+    width: 50%;
+    margin-left: 30%;
+    text-align: center;
+}
+.what h1{
+    color: brown;
+    align-items: center;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.what p{
+    align-items: center;
+    font-size: 20px;
+    color: #000;
+    margin:20px;
+    background-color: yellow;
+}
+.people1{
+    display: flex; /* تفعيل Flexbox */
+    justify-content: space-between; /* توزيع المسافة بين البطاقات */
+    gap: 25px; /* مسافة بين البطاقات */
+    padding: 0 50px; 
+    width: 80%;
+    margin: auto;
+    padding-block: 50px;
+    flex: 1; /* جعل البطاقات تأخذ نفس المساحة */
+    text-align: center; /* محاذاة محتوى البطاقة لليسار */
+    background-color: #eef2f1; /* خلفية بيضاء للبطاقة */
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.08);
+    margin-bottom: 5%;
+}
+.image1{
+    float: left;
+    width: 20%;
+    margin-right: 40px;
+}
+.david1{
+    align-items: center;
+    font-size: 20px;
+    background-color: yellow;
+    color: #423e3e;
+    margin:20px;
+}
+.david2{
+    align-items: center;
+    font-size: 20px;
+    color: #f70404;
+    margin:50px;
+}
+.people2{
+    display: flex; /* تفعيل Flexbox */
+    justify-content: space-between; /* توزيع المسافة بين البطاقات */
+    gap: 25px; /* مسافة بين البطاقات */
+    padding: 0 50px;
+    width: 80%;
+    margin: auto;
+    padding-block: 50px;
+    flex: 1; /* جعل البطاقات تأخذ نفس المساحة */
+    text-align: center; /* محاذاة محتوى البطاقة لليسار */
+    background-color: #eef2f1; /* خلفية بيضاء للبطاقة */
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.08); 
+    margin-bottom:5% ;
+}
+.image2{
+    float: left;
+    width: 20%;
+    margin-right: 40px;
+}
+.mike1{
+    align-items: center;
+    font-size: 20px;
+    background-color: yellow;
+    color: #423e3e;
+    margin:20px;
+}
+.mike2{
+    align-items: center;
+    font-size: 20px;
+    color: #f70404;
+    margin:50px;
+}
+.people3{
+    display: flex; /* تفعيل Flexbox */
+    justify-content: space-between; /* توزيع المسافة بين البطاقات */
+    gap: 25px; /* مسافة بين البطاقات */
+    padding: 50px;
+    margin: auto; 
+    width: 80%;
+    margin: auto;
+    padding-block: 50px;
+    flex: 1; /* جعل البطاقات تأخذ نفس المساحة */
+    text-align: center; /* محاذاة محتوى البطاقة لليسار */
+    background-color: #eef2f1; /* خلفية بيضاء للبطاقة */
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.08);
+}
+.image3{
+    float: left;
+    width: 20%;
+    margin-right: 40px;
+}
+.james1{
+    align-items: center;
+    font-size: 20px;
+    background-color: yellow;
+    color: #423e3e;
+    margin:20px;
+}
+.james2{
+    align-items: center;
+    font-size: 20px;
+    color: #f70404;
+    margin:50px;
+}
+.stats-bar {
+    /* يضمن أن العناصر الفرعية تظهر جنبًا إلى جنب */
+    display: flex;
+    /* يوزع المساحة المتاحة بالتساوي بين العناصر */
+    justify-content: space-around; /* أو space-between أو evenl */
+    /* المحاذاة في المركز الأفقي */
+    align-items: center;
+    /* تحديد لون الخلفية (إذا لزم الأمر) */
+    background-color: #a2daa5; /* لون فاتح مشابه للصورة */
+    /* إضافة مسافات داخلية علوية وسفلية */
+    margin: auto;
+    margin-top: 10%;
+    padding: 50px;
+    /* عرض الشريط بالكامل */
+    width: 80%;
+    border-radius: 50%;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.stat-item {
+    /* محاذاة النص في منتصف كل عمود */
+    text-align: center;
+    /* يسمح ببعض المرونة في العرض */
+    flex-grow: 1;
+}
+.stats-bar .number {
+    /* جعل الأرقام كبيرة وعريضة (Bold) */
+    font-size: 48px; /* يمكنك التعديل على الحجم */
+    font-weight: 700;
+    /* تحديد لون النص (غامق جدًا) */
+    color: #333;
+    /* إضافة هامش أسفل الرقم لفصله عن العنوان */
+    margin-bottom: 5px;
+}
+
+.stats-bar .label {
+    /* جعل العناوين أصغر وأقل وضوحًا */
+    font-size: 16px;
+    font-weight: 400; /* عادي */
+    /* لون أفتح قليلًا */
+    color: #666;
+    /* لضمان أن النص لا ينكسر بشكل سيئ */
+    white-space: nowrap;
+}
+
+.form-container {
+    background: rgb(2, 247, 255);
+    padding: 30px;
+    margin: 350px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 50%;
+    height: 100%;
+  }
+
+  h2 {
+    text-align: center;
+    color: #004d99;
+    margin-bottom: 10px;
+  }
+
+  p {
+    text-align: center;
+    color:grey;
+    font-size: 20px;
+    margin-bottom: 25px;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: bold;
+  }
+  .last1{
+    margin-left: 50%;
+  }
+  .last2{
+     margin-left: 50%;
+  }
+
+  input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+
+  textarea {
+    resize: none;
+    height: 80px;
+  }
+
+  .name-fields {
+    display: flex;
+    gap: 10px;
+  }
+
+  .name-fields input {
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+    background-color: #000;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  button:hover {
+    background-color: #333;
+  }
+
+  .footer-text {
+    text-align: center;
+    font-size: 15px;
+    color: #888;
+    margin-top: 10px;
+  }
+
+/* General Footer Styling */
+.main-footer {
+    background-color: #0d1a2c; /* Dark blue/black background */
+    color: #f0f8ff; /* Light text color (almost white) */
+    padding: 40px 60px 20px;
+ /* Padding for the entire footer (top/bottom/sides) */
+    font-family: Arial, sans-serif; /* Use a common font */
+    border-radius: 10%;
+}
+
+/* Container for the main content (3 columns) */
+.footer-content {
+    width: 100%;
+    display: flex; /* Enable flexbox for columns */
+    justify-content: space-between; /* Space out the three main columns */
+    gap: 40px; /* Space between the columns */
+     
+    margin: auto 
+
+}
+
+/* Styles for each column */
+.footer-col1 p {
+    /* Base style for columns */
+    font-weight: bold;
+    color: grey;
+}
+
+/* Specific styling for the Info Column (FitCore) */
+.info-col {
+    flex-basis: 40%; /* Make the first column wider */
+}
+
+.info-col h3 {
+    font-size: 24px; /* Larger size for the main brand name */
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.info-col p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Social Links */
+.social-links  {
+    text-decoration: none;
+    font-size: 20px;
+    margin-right: 5px;
+}
+.face{
+    color: #004d99;
+}
+
+/*.social-links .separator {
+    color: #667e9b; /* Slightly muted separator color 
+    margin: 0 5px;
+}*/
+.insta{
+    color: red;
+}
+.twit{
+    color: blueviolet;
+}
+
+/* Specific styling for Quick Links and Contact Info columns */
+.links-col, .contact-col {
+    flex-basis: 25%; /* Give equal width to the two smaller columns */
+}
+
+.links-col h4, .contact-col h4 {
+    font-size: 18px; /* Heading for 'Quick Links' and 'Contact Info' */
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #b2c9e7; /* Slightly brighter heading color */
+}
+
+h5 .add{
+    font-weight: 900;
+}
+h5 .phone{
+    font-weight: 900;
+}
+h5 .hours{
+    font-weight: 900;
+}
+
+/* Links List */
+.links-col ul {
+    list-style: none; /* Remove bullet points */
+    padding: 0;
+    margin: 0;
+}
+
+.links-col ul li {
+    margin-bottom: 10px;
+}
+
+.links-col a {
+    color: #f0f8ff;
+    text-decoration: none; /* Remove underline */
+    font-size: 14px;
+    opacity: 0.8; /* Make links slightly less bright */
+    transition: opacity 0.2s;
+}
+
+.links-col a:hover {
+    opacity: 1;
+}
+
+/* Contact Info */
+.contact-col p {
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.contact-col strong {
+    display: block; /* Make the bold title sit on its own line */
+    font-size: 16px;
+    margin-bottom: 2px;
+}
+
+/* Horizontal Divider */
+.footer-divider {
+    border-top: 1px solid #33475d; /* Light gray line */
+    margin: 30px auto 20px; /* Space above and below the line */
+    max-width: 1200px; /* Match content width */
+}
+
+/* Bottom Copyright and Links Bar */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between; /* Puts copyright left, links right */
+    align-items: center;
+    font-size: 12px;
+    opacity: 0.7;
+    max-width: 1200px; /* Match content width */
+    margin: 0 auto;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+.footer-bottom .bottom-links a {
+    color: #f0f8ff;
+    text-decoration: none;
+    margin-left: 20px;
+    opacity: 0.8;
+}
+
+.footer-bottom .bottom-links a:hover {
+    opacity: 1;
+}
+
+/* Optional: Basic responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column; /* Stack columns vertically on smaller screens */
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
+    
+    .info-col, .links-col, .contact-col {
+        flex-basis: 100%; /* Take up full width */
+        max-width: 300px; /* Limit width for a cleaner look */
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    
+    .footer-bottom .bottom-links a {
+        margin: 0 10px;
+    }
+}
